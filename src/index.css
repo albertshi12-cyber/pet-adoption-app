@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-fixed: #ffaf72;
+  --color-primary: #944c00;
+  --color-surface-container-high: #ede7e3;
+  --color-error-container: #fa7150;
+  --color-on-secondary-fixed-variant: #005ca8;
+  --color-on-tertiary-container: #563500;
+  --color-on-tertiary: #fff7f3;
+  --color-on-surface: #35322f;
+  --color-tertiary: #855500;
+  --color-tertiary-fixed-dim: #eea439;
+  --color-background: #fef8f5;
+  --color-on-background: #35322f;
+  --color-on-secondary: #f8f8ff;
+  --color-surface-dim: #dfd9d4;
+  --color-surface-container-low: #f8f2ef;
+  --color-primary-dim: #824200;
+  --color-surface-bright: #fef8f5;
+  --color-on-primary-container: #602f00;
+  --color-surface: #fef8f5;
+  --color-surface-container-lowest: #ffffff;
+  --color-secondary-fixed: #d4e3ff;
+  --color-secondary-dim: #005499;
+  --color-on-surface-variant: #625e5b;
+  --color-inverse-primary: #f99138;
+  --color-secondary-fixed-dim: #bcd6ff;
+  --color-on-primary-fixed: #421e00;
+  --color-outline-variant: #b6b1ad;
+  --color-error: #aa371c;
+  --color-on-primary: #fff7f4;
+  --color-surface-variant: #e8e1dd;
+  --color-tertiary-fixed: #feb246;
+  --color-on-tertiary-fixed-variant: #623d00;
+  --color-error-dim: #821a01;
+  --color-on-error-container: #671200;
+  --color-surface-tint: #944c00;
+  --color-on-tertiary-fixed: #3a2300;
+  --color-inverse-on-surface: #a09c9a;
+  --color-on-secondary-container: #005397;
+  --color-surface-container-highest: #e8e1dd;
+  --color-on-secondary-fixed: #004077;
+  --color-secondary-container: #d4e3ff;
+  --color-tertiary-dim: #754a00;
+  --color-surface-container: #f3ede9;
+  --color-on-primary-fixed-variant: #6e3700;
+  --color-tertiary-container: #feb246;
+  --color-primary-fixed-dim: #ff9b48;
+  --color-outline: #7e7a76;
+  --color-inverse-surface: #0f0e0d;
+  --color-secondary: #0960ac;
+  --color-on-error: #fff7f6;
+  --color-primary-container: #ffaf72;
+
+  --font-headline: "Plus Jakarta Sans", "Noto Sans SC", sans-serif;
+  --font-body: "Be Vietnam Pro", "Noto Sans SC", sans-serif;
+  --font-label: "Be Vietnam Pro", "Noto Sans SC", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+h1, h2, h3, .font-headline {
+  font-family: var(--font-headline);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
